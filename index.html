@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>App Legal Pages</title>
+    <style>
+      :root {
+        --bg: #050816;
+        --accent: #38bdf8;
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        padding: 2.5rem 1.5rem 3rem;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+        background: radial-gradient(circle at top left, #1e293b 0, #020617 45%, #000 100%);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+      }
+      .page {
+        max-width: 720px;
+        margin: 0 auto;
+        background: linear-gradient(145deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.96));
+        border-radius: 24px;
+        border: 1px solid rgba(148, 163, 184, 0.16);
+        box-shadow: 0 24px 80px rgba(15, 23, 42, 0.7), 0 0 0 1px rgba(15, 23, 42, 0.8);
+        padding: 2.5rem 2rem;
+        position: relative;
+        overflow: hidden;
+      }
+      .page::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.12), transparent 50%);
+        mix-blend-mode: soft-light;
+        pointer-events: none;
+        z-index: -1;
+      }
+      h1 {
+        margin: 0 0 0.5rem;
+        font-size: clamp(1.75rem, 2.2vw, 2rem);
+        letter-spacing: -0.03em;
+      }
+      .intro {
+        color: var(--muted);
+        font-size: 0.95rem;
+        line-height: 1.6;
+        margin-bottom: 2rem;
+      }
+      .app-list { list-style: none; margin: 0; padding: 0; }
+      .app-list li {
+        margin-bottom: 1.25rem;
+        padding: 1rem 1.1rem;
+        border-radius: 16px;
+        border: 1px solid rgba(148, 163, 184, 0.2);
+        background: rgba(15, 23, 42, 0.5);
+      }
+      .app-list .app-title {
+        font-weight: 600;
+        font-size: 1.05rem;
+        margin-bottom: 0.5rem;
+      }
+      .app-list .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.75rem 1.25rem;
+      }
+      .app-list a {
+        color: var(--accent);
+        text-decoration: none;
+        font-size: 0.9rem;
+      }
+      .app-list a:hover { text-decoration: underline; }
+      @media (max-width: 720px) {
+        body { padding: 1.5rem 1rem 2rem; }
+        .page { padding: 1.75rem 1.25rem; border-radius: 20px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <h1>App Legal Pages</h1>
+      <p class="intro">
+        This site hosts legal documents (privacy policies and terms of service) for my mobile and desktop apps.
+        Choose an app below to view its privacy policy and terms.
+      </p>
+      <ul class="app-list">
+        <li>
+          <span class="app-title">Motiv</span>
+          <div class="links">
+            <a href="motiv/privacy.html">Privacy Policy</a>
+            <a href="motiv/terms.html">Terms &amp; Conditions</a>
+          </div>
+        </li>
+        <!-- Add more apps here: duplicate the <li> block and update app title + links to appname/privacy.html and appname/terms.html -->
+      </ul>
+    </main>
+  </body>
+</html>

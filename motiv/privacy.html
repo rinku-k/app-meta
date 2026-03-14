@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Motiv – Privacy Policy</title>
+    <style>
+      :root {
+        --bg: #050816;
+        --bg-alt: #0b1020;
+        --card: #111827;
+        --accent: #38bdf8;
+        --accent-soft: rgba(56, 189, 248, 0.12);
+        --text: #e5e7eb;
+        --muted: #9ca3af;
+        --border: #1f2933;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 2.5rem 1.5rem 3rem;
+        font-family: system-ui, -apple-system, BlinkMacSystemFont, 'SF Pro Text', sans-serif;
+        background: radial-gradient(circle at top left, #1e293b 0, #020617 45%, #000 100%);
+        color: var(--text);
+        -webkit-font-smoothing: antialiased;
+      }
+
+      .page {
+        max-width: 880px;
+        margin: 0 auto;
+        background: linear-gradient(145deg, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 0.96));
+        border-radius: 24px;
+        border: 1px solid rgba(148, 163, 184, 0.16);
+        box-shadow:
+          0 24px 80px rgba(15, 23, 42, 0.7),
+          0 0 0 1px rgba(15, 23, 42, 0.8);
+        padding: 2.75rem 2.5rem 2.5rem;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .page::before {
+        content: '';
+        position: absolute;
+        inset: 0;
+        background:
+          radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.18), transparent 55%),
+          radial-gradient(circle at 100% 0, rgba(251, 191, 36, 0.1), transparent 50%);
+        mix-blend-mode: soft-light;
+        opacity: 0.9;
+        pointer-events: none;
+        z-index: -1;
+      }
+
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: flex-start;
+        gap: 1.5rem;
+        margin-bottom: 2.75rem;
+      }
+
+      .title-group {
+        max-width: 540px;
+      }
+
+      .app-name {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.6rem;
+        font-weight: 600;
+        letter-spacing: 0.08em;
+        font-size: 0.82rem;
+        text-transform: uppercase;
+        color: var(--muted);
+        padding: 0.25rem 0.85rem;
+        border-radius: 999px;
+        border: 1px solid rgba(148, 163, 184, 0.35);
+        background: radial-gradient(circle at 0 0, rgba(248, 250, 252, 0.18), transparent 60%);
+        backdrop-filter: blur(12px);
+      }
+
+      .app-dot {
+        width: 7px;
+        height: 7px;
+        background: radial-gradient(circle at 30% 30%, #facc15, #f97316 60%, #fb7185 100%);
+        border-radius: 999px;
+        box-shadow: 0 0 12px rgba(251, 191, 36, 0.7);
+      }
+
+      h1 {
+        margin: 0.75rem 0 0.5rem;
+        font-size: clamp(1.9rem, 2.35vw, 2.3rem);
+        letter-spacing: -0.03em;
+      }
+
+      .subtitle {
+        margin: 0;
+        color: var(--muted);
+        font-size: 0.95rem;
+        max-width: 520px;
+      }
+
+      .meta {
+        text-align: right;
+        font-size: 0.82rem;
+        color: var(--muted);
+      }
+
+      .meta-label {
+        text-transform: uppercase;
+        letter-spacing: 0.14em;
+        font-weight: 600;
+        color: #9ca3af;
+        font-size: 0.78rem;
+      }
+
+      .meta-value {
+        margin-top: 0.3rem;
+      }
+
+      .chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+        margin-top: 0.9rem;
+      }
+
+      .chip {
+        font-size: 0.78rem;
+        color: var(--muted);
+        border-radius: 999px;
+        padding: 0.18rem 0.7rem;
+        border: 1px solid rgba(148, 163, 184, 0.22);
+        background: rgba(15, 23, 42, 0.7);
+        backdrop-filter: blur(10px);
+      }
+
+      .pill-highlight {
+        border-color: rgba(56, 189, 248, 0.7);
+        background: radial-gradient(circle at 0 0, rgba(56, 189, 248, 0.27), transparent 65%);
+        color: #e0f2fe;
+      }
+
+      h2 {
+        font-size: 1.15rem;
+        margin: 2.1rem 0 0.75rem;
+        letter-spacing: -0.01em;
+      }
+
+      p {
+        font-size: 0.93rem;
+        line-height: 1.7;
+        margin: 0.3rem 0 0.2rem;
+        color: var(--text);
+      }
+
+      ul {
+        margin: 0.3rem 0 0.2rem 1.3rem;
+        padding: 0;
+      }
+
+      li {
+        font-size: 0.93rem;
+        line-height: 1.6;
+        margin: 0.25rem 0;
+        color: var(--text);
+      }
+
+      strong {
+        color: #e5e7eb;
+        font-weight: 600;
+      }
+
+      code {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', 'Courier New',
+          monospace;
+        font-size: 0.85em;
+        background: rgba(15, 23, 42, 0.85);
+        padding: 0.12rem 0.35rem;
+        border-radius: 999px;
+        border: 1px solid rgba(51, 65, 85, 0.9);
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .note {
+        font-size: 0.8rem;
+        color: var(--muted);
+        margin-top: 0.25rem;
+      }
+
+      .card {
+        margin-top: 1.3rem;
+        padding: 1.05rem 1.1rem 1rem;
+        border-radius: 16px;
+        border: 1px solid rgba(148, 163, 184, 0.25);
+        background: radial-gradient(circle at top left, rgba(15, 23, 42, 0.6), rgba(15, 23, 42, 0.96));
+      }
+
+      .card-label {
+        font-size: 0.78rem;
+        letter-spacing: 0.16em;
+        text-transform: uppercase;
+        color: #9ca3af;
+        margin-bottom: 0.2rem;
+      }
+
+      .card-title {
+        font-size: 0.96rem;
+        margin: 0 0 0.35rem;
+      }
+
+      .inline-list {
+        list-style: none;
+        margin-left: 0;
+      }
+
+      .inline-list li::before {
+        content: '•';
+        display: inline-block;
+        margin-right: 0.5rem;
+        color: var(--accent);
+      }
+
+      .section-divider {
+        border: 0;
+        border-top: 1px solid rgba(148, 163, 184, 0.28);
+        margin: 2.1rem 0 1.65rem;
+      }
+
+      .back-link {
+        display: inline-block;
+        margin-top: 1.5rem;
+        font-size: 0.9rem;
+      }
+
+      @media (max-width: 720px) {
+        body {
+          padding: 1.5rem 1rem 2.25rem;
+        }
+
+        .page {
+          padding: 1.8rem 1.35rem 1.8rem;
+          border-radius: 20px;
+        }
+
+        header {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 1rem;
+        }
+
+        .meta {
+          text-align: left;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page" aria-labelledby="policy-title">
+      <header>
+        <div class="title-group">
+          <div class="app-name">
+            <span class="app-dot" aria-hidden="true"></span>
+            <span>Motiv</span>
+          </div>
+          <h1 id="policy-title">Privacy Policy</h1>
+          <p class="subtitle">
+            This Privacy Policy explains how Motiv (the "App", "we", "us") handles information when you use the Motiv
+            desktop application and the Motiv Android mobile application (together, the "Services").
+          </p>
+          <div class="chip-row" aria-hidden="true">
+            <span class="chip pill-highlight">Designed for privacy-first desktop &amp; mobile use</span>
+            <span class="chip">No account required</span>
+            <span class="chip">Local preferences storage</span>
+          </div>
+        </div>
+      </header>
+
+      <section aria-label="Summary">
+        <div class="card">
+          <div class="card-label">At a glance</div>
+          <h2 class="card-title">Short version</h2>
+          <ul class="inline-list">
+            <li>Motiv is a desktop app that generates motivational quote wallpapers.</li>
+            <li>Your preferences (categories, style, timing, frequency) are stored locally on your device.</li>
+            <li>The app does not create user accounts and does not directly collect names, emails, or payment details.</li>
+            <li>When you choose to share or sync content, limited data may leave your device to complete that action.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section aria-label="Controller information">
+        <h2>1. Who is responsible for your data?</h2>
+        <p>
+          The data "controller" for information processed by the Motiv desktop and Android apps is the individual
+          developer or entity that publishes Motiv (referred to in this document as "we", "us", or "our").
+        </p>
+        <p>
+          <strong>Contact:</strong> You can contact us at <code>rklearn15@gmail.com</code>.
+        </p>
+      </section>
+
+      <section aria-label="Scope">
+        <h2>2. What this policy covers</h2>
+        <p>This Privacy Policy applies to:</p>
+        <ul>
+          <li>Use of the Motiv desktop application for supported operating systems.</li>
+          <li>Use of the Motiv Android mobile application distributed through Google Play or other official app stores.</li>
+          <li>
+            Any in-app features, such as wallpaper generation, daily wallpaper automation, QR-based preference import /
+            export, and sharing wallpapers or quotes.
+          </li>
+        </ul>
+        <p>
+          This policy does <strong>not</strong> cover third-party websites or services that you may access via links
+          from within the App (for example, donation or sponsor links). Those services have their own privacy policies.
+        </p>
+      </section>
+
+      <section aria-label="Data we process">
+        <h2>3. What information we process</h2>
+        <p>The Motiv app is designed to minimize the amount of personal data we process. In particular:</p>
+        <h3>3.1. Data you choose to provide</h3>
+        <ul>
+          <li>
+            <strong>Motivation and quote preferences</strong> – categories you like (e.g. focus, self‑care),
+            preferred motivation style (e.g. gentle, direct), time-of-day preference, and quote frequency.
+          </li>
+          <li>
+            <strong>Wallpaper settings</strong> – selected wallpaper resolution, gradient / style presets, and
+            whether daily auto‑apply is enabled.
+          </li>
+          <li>
+            <strong>QR import / export data</strong> – when you export preferences to a QR code or import them, the
+            encoded payload contains your Motiv preferences (no name, email, or contact details).
+          </li>
+        </ul>
+
+        <h3>3.2. Automatically processed information</h3>
+        <ul>
+          <li>
+            <strong>Local technical information</strong> – the App interacts with your operating system's wallpaper
+            or home-screen APIs to set your background or generate shareable images. This involves generating an image
+            on your device and passing it to the OS-level wallpaper or sharing mechanism.
+          </li>
+          <li>
+            <strong>Basic usage state</strong> – for example, whether onboarding has been completed, whether the daily
+            auto‑apply feature has already run today, and if the sponsor banner has been dismissed for a period of
+            time.
+          </li>
+        </ul>
+
+        <h3>3.3. Mobile‑specific information and permissions</h3>
+        <p>
+          On Android, the App may request certain permissions solely to deliver core functionality. Depending on your
+          device and Android version, this can include:
+        </p>
+        <ul>
+          <li>
+            <strong>Camera</strong> – used only when you choose to scan a QR code to import preferences. The camera
+            feed is processed on your device to detect the QR code; we do not receive or store raw camera images.
+          </li>
+          <li>
+            <strong>Storage / photos &amp; media (if requested)</strong> – used only to save or apply a generated
+            wallpaper, or to share an image you explicitly create from within the App.
+          </li>
+          <li>
+            <strong>Notifications (if implemented)</strong> – used only to send optional reminders or daily
+            motivational messages, if you opt in. You can disable notifications at any time in your device settings.
+          </li>
+        </ul>
+        <p>
+          You can manage these permissions at any time in your Android system settings. If you deny a permission, some
+          features (for example QR scanning) may not work, but the rest of the App will continue to function where
+          possible.
+        </p>
+
+        <h3>3.4. Information we do <em>not</em> intentionally collect</h3>
+        <ul>
+          <li>No account registration data (no name, email, or password is required to use the App).</li>
+          <li>No payment information is processed by the App itself.</li>
+          <li>No in‑app analytics SDKs or advertising identifiers are embedded in the App codebase as currently shipped.</li>
+        </ul>
+        <p class="note">
+          Note: your operating system or app store (e.g. Google, Apple, Microsoft, distribution platform) may collect
+          their own telemetry, diagnostics, or crash reports when you install or run apps. That data is controlled by
+          those providers, not by Motiv.
+        </p>
+      </section>
+
+      <section aria-label="How and why we use data">
+        <h2>4. How and why we use your information</h2>
+        <p>We use your information only for the following purposes:</p>
+        <ul>
+          <li>
+            <strong>To provide core functionality of the App</strong> – including generating quote wallpapers,
+            applying them as your desktop background, refreshing quotes, and persisting your preferences between
+            sessions.
+          </li>
+          <li>
+            <strong>To personalize your experience</strong> – using your chosen categories, motivation style, and
+            frequency settings to determine which quotes to display each day.
+          </li>
+          <li>
+            <strong>To enable syncing with other Motiv apps</strong> – when you import or export via QR code, the
+            encoded data is used to sync your preferences between devices.
+          </li>
+          <li>
+            <strong>To support sharing</strong> – when you share a wallpaper or quote, the App generates an image and /
+            or text snippet to send to your clipboard or OS‑level share interface.
+          </li>
+        </ul>
+        <p>
+          Where applicable under laws such as the EU GDPR, our legal bases for processing this limited information are:
+          (a) performance of a contract (providing the App you chose to install), and (b) your consent, where you
+          actively enable optional features like daily auto‑apply or sharing.
+        </p>
+      </section>
+
+      <section aria-label="Data storage">
+        <h2>5. Where your data is stored and for how long</h2>
+        <ul>
+          <li>
+            <strong>Local storage only</strong> – your preferences and wallpaper settings are stored locally on your
+            device (for example, using the app's configuration files, operating system storage APIs, or local
+            application data folders).
+          </li>
+          <li>
+            <strong>No default remote database</strong> – we do not, by default, store your preferences in a cloud
+            database that we control.
+          </li>
+          <li>
+            <strong>Retention</strong> – your information is kept for as long as the App remains installed and until
+            you reset or remove it. You can reset preferences from within the App, or uninstall the App to remove local
+            data subject to your OS behaviour.
+          </li>
+        </ul>
+      </section>
+
+      <section aria-label="Sharing and third parties">
+        <h2>6. Sharing and third‑party services</h2>
+        <p>
+          We do <strong>not</strong> sell or rent your personal data. We only share data in limited ways needed to
+          operate the App:
+        </p>
+        <ul>
+          <li>
+            <strong>Operating system integrations</strong> – when you apply a wallpaper or share content, the App
+            passes the generated image and / or text to your operating system's APIs (for example, wallpaper setting,
+            clipboard, or share sheet).
+          </li>
+          <li>
+            <strong>Donation / sponsor links</strong> – if you click external support links (for example,
+            "buy me a coffee"), you will be taken to third‑party websites that have their own privacy practices. Any
+            information you provide there is handled by those services, not by the Motiv app.
+          </li>
+        </ul>
+        <p>
+          If in the future we integrate analytics or cloud sync services, this Privacy Policy will be updated to
+          describe what is collected, for which purposes, and how you can opt out where required by law.
+        </p>
+      </section>
+
+      <section aria-label="Security">
+        <h2>7. How we protect your information</h2>
+        <p>We take reasonable technical and organizational measures to help keep your information secure, including:</p>
+        <ul>
+          <li>Minimizing the personal data processed by the App wherever practical.</li>
+          <li>Relying primarily on local storage so that your preferences stay on your own device.</li>
+          <li>Using the underlying operating system's security model for file and wallpaper access.</li>
+        </ul>
+        <p>
+          No software system can be completely secure. You are responsible for maintaining the security of your device,
+          including using up‑to‑date operating system versions and reasonable access controls.
+        </p>
+      </section>
+
+      <section aria-label="Your rights">
+        <h2>8. Your rights and choices</h2>
+        <p>
+          Depending on your location, you may have rights under data protection laws (such as the EU General Data
+          Protection Regulation, the UK GDPR, or the California Consumer Privacy Act) including the right to:
+        </p>
+        <ul>
+          <li>Access the personal data we process about you.</li>
+          <li>Request correction of inaccurate data.</li>
+          <li>Request deletion of data in certain circumstances.</li>
+          <li>Object to or restrict certain processing.</li>
+          <li>Port data to another service where technically feasible.</li>
+        </ul>
+        <p>
+          Because Motiv is primarily a local desktop app with minimal personal data, many of these rights can be
+          exercised directly by you through:
+        </p>
+        <ul>
+          <li>Adjusting or resetting your preferences within the App.</li>
+          <li>Uninstalling the App from your device.</li>
+        </ul>
+        <p>
+          If you cannot exercise your rights through the App, you can contact us using the details in section 1, and
+          we will respond in line with applicable laws.
+        </p>
+      </section>
+
+      <section aria-label="Children">
+        <h2>9. Children's privacy</h2>
+        <p>
+          The App is designed for general audiences and is <strong>not</strong> directed at children under the age of
+          13 (or the equivalent age in your jurisdiction). We do not knowingly collect personal data from children.
+        </p>
+        <p>
+          If you believe that a child has provided us with personal information, please contact us so we can take
+          appropriate steps, including deletion where required.
+        </p>
+      </section>
+
+      <section aria-label="International users">
+        <h2>10. International use</h2>
+        <p>
+          The App may be used by individuals in different countries. Because the App stores data locally on your
+          device rather than in a central database, your information generally remains in the country where your device
+          is located, subject to how your operating system and backups handle application data.
+        </p>
+      </section>
+
+      <section aria-label="Changes">
+        <h2>11. Changes to this Privacy Policy</h2>
+        <p>
+          We may update this Privacy Policy from time to time to reflect changes in the App, applicable laws, or other
+          operational considerations. When we make material changes, we will update the "Effective date" at the top of
+          this document and, where reasonable, may provide an in‑app notice.
+        </p>
+        <p>
+          The version of this Privacy Policy available at the time you use the App governs how we handle your
+          information.
+        </p>
+      </section>
+
+      <section aria-label="Contact">
+        <h2>12. Contact us</h2>
+        <p>
+          If you have questions about this Privacy Policy or how Motiv handles your information, please contact us at:
+        </p>
+        <p>
+          <strong>Email:</strong> <code>rklearn15@gmail.com</code><br />
+          <strong>Preferred subject line:</strong> "Motiv – Privacy Request"
+        </p>
+      </section>
+
+      <hr class="section-divider" />
+
+      <p class="note">
+        This Privacy Policy is provided for informational purposes only and does not constitute legal advice. For
+        specific guidance or compliance questions, please consult with a qualified attorney.
+      </p>
+
+      <p><a href="../index.html" class="back-link">← Back to App Legal Pages</a></p>
+    </main>
+  </body>
+</html>
